@@ -1,0 +1,29 @@
+{
+  "label": "demo_route",
+  "success": true,
+  "failure": "",
+  "dynamic_obstacle": null,
+  "planned_length_m": 13.225,
+  "raw_length_m": 15.75,
+  "travelled_m": 12.746,
+  "planning_mean_ms": 42.73,
+  "planning_max_ms": 97.16,
+  "plans": 5,
+  "expanded_cells": 5516,
+  "replans": 0,
+  "straight_moves": 315,
+  "diagonal_moves": 0,
+  "turns": 1,
+  "duration_s": 47.0,
+  "min_range_m": 0.899,
+  "max_speed_mps": 0.558,
+  "point_errors_m": [
+    0.109,
+    0.098,
+    0.106,
+    0.098,
+    0.097
+  ],
+  "mean_error_m": 0.102,
+  "max_error_m": 0.109
+}

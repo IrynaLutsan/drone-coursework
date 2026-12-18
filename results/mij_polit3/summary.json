@@ -1,0 +1,32 @@
+{
+  "label": "mij_polit3",
+  "success": true,
+  "failure": "",
+  "dynamic_obstacle": [
+    6.7094813510761036,
+    0.5744079830571245
+  ],
+  "planned_length_m": 23.304,
+  "raw_length_m": 27.85,
+  "travelled_m": 15.933,
+  "planning_mean_ms": 45.37,
+  "planning_max_ms": 78.79,
+  "plans": 7,
+  "expanded_cells": 6361,
+  "replans": 2,
+  "straight_moves": 557,
+  "diagonal_moves": 0,
+  "turns": 46,
+  "duration_s": 71.8,
+  "min_range_m": 0.752,
+  "max_speed_mps": 0.546,
+  "point_errors_m": [
+    0.102,
+    0.135,
+    0.1,
+    0.131,
+    0.097
+  ],
+  "mean_error_m": 0.113,
+  "max_error_m": 0.135
+}

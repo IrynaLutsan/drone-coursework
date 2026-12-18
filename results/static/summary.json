@@ -1,0 +1,29 @@
+{
+  "label": "static",
+  "success": true,
+  "failure": "",
+  "dynamic_obstacle": null,
+  "planned_length_m": 17.828,
+  "raw_length_m": 20.9,
+  "travelled_m": 13.076,
+  "planning_mean_ms": 43.08,
+  "planning_max_ms": 78.86,
+  "plans": 6,
+  "expanded_cells": 5018,
+  "replans": 1,
+  "straight_moves": 418,
+  "diagonal_moves": 0,
+  "turns": 34,
+  "duration_s": 52.7,
+  "min_range_m": 0.818,
+  "max_speed_mps": 0.552,
+  "point_errors_m": [
+    0.1,
+    0.108,
+    0.108,
+    0.098,
+    0.097
+  ],
+  "mean_error_m": 0.102,
+  "max_error_m": 0.108
+}

@@ -1,0 +1,33 @@
+{"event": "state", "time": 44.6, "state": "PREARM"}
+{"event": "state", "time": 44.800000000000004, "state": "SETTING_GUIDED"}
+{"event": "state", "time": 45.0, "state": "ARMING"}
+{"event": "state", "time": 45.2, "state": "TAKING_OFF"}
+{"event": "takeoff_completed", "time": 50.400000000000006, "start": [0.0017358270917544334, 0.0020497465054081783], "targets": [[5.201735827091754, 1.1020497465054082], [7.801735827091754, 0.2020497465054082], [8.201735827091754, 0.0020497465054081783], [5.801735827091754, 0.0020497465054081783], [4.001735827091754, 0.8020497465054082]]}
+{"event": "state", "time": 50.400000000000006, "state": "PLANNING"}
+{"event": "plan", "time": 50.400000000000006, "plan_id": 1, "found": true, "reason": "ok", "points": [[0.0017457216756590437, 0.0020961693062361815], [2.1661391049788032, 1.0978367908888744], [5.201735827091754, 1.1020497465054082]], "planning_ms": 65.38286595605314, "expanded": 5323, "length": 5.461552288875968, "raw_length": 6.3000000938773155, "straight_moves": 126, "diagonal_moves": 0, "turns": 1, "smoothing_passes": 3}
+{"event": "state", "time": 50.5, "state": "FOLLOWING"}
+{"event": "state", "time": 60.800000000000004, "state": "SETTLING"}
+{"event": "target_reached", "time": 61.800000000000004, "index": 1, "target": [5.201735827091754, 1.1020497465054082], "error": 0.09564444077278078}
+{"event": "state", "time": 61.800000000000004, "state": "PLANNING"}
+{"event": "plan", "time": 61.800000000000004, "plan_id": 2, "found": true, "reason": "ok", "points": [[5.106880275227655, 1.0931993753380365], [7.801735827091754, 0.2020497465054082]], "planning_ms": 22.789663984440267, "expanded": 73, "length": 2.8383787813435486, "raw_length": 3.6000000536441803, "straight_moves": 72, "diagonal_moves": 0, "turns": 0, "smoothing_passes": 1}
+{"event": "state", "time": 61.900000000000006, "state": "FOLLOWING"}
+{"event": "state", "time": 67.0, "state": "SETTLING"}
+{"event": "target_reached", "time": 68.0, "index": 2, "target": [7.801735827091754, 0.2020497465054082], "error": 0.08999264542528172}
+{"event": "state", "time": 68.0, "state": "PLANNING"}
+{"event": "plan", "time": 68.0, "plan_id": 3, "found": true, "reason": "ok", "points": [[7.716556544164402, 0.22942422344521002], [8.201735827091754, 0.0020497465054081783]], "planning_ms": 18.4077670564875, "expanded": 16, "length": 0.5358153500465885, "raw_length": 0.7500000111758709, "straight_moves": 15, "diagonal_moves": 0, "turns": 0, "smoothing_passes": 1}
+{"event": "state", "time": 68.10000000000001, "state": "FOLLOWING"}
+{"event": "state", "time": 69.80000000000001, "state": "SETTLING"}
+{"event": "target_reached", "time": 70.80000000000001, "index": 3, "target": [8.201735827091754, 0.0020497465054081783], "error": 0.1075662007512164}
+{"event": "state", "time": 70.80000000000001, "state": "PLANNING"}
+{"event": "plan", "time": 70.80000000000001, "plan_id": 4, "found": true, "reason": "ok", "points": [[8.10662291383884, 0.05349946529753431], [5.801735827091754, 0.0020497465054081783]], "planning_ms": 23.129648994654417, "expanded": 48, "length": 2.3054612458719106, "raw_length": 2.350000035017729, "straight_moves": 47, "diagonal_moves": 0, "turns": 0, "smoothing_passes": 1}
+{"event": "state", "time": 70.9, "state": "FOLLOWING"}
+{"event": "state", "time": 75.4, "state": "SETTLING"}
+{"event": "target_reached", "time": 76.4, "index": 4, "target": [5.801735827091754, 0.0020497465054081783], "error": 0.08059073032403541}
+{"event": "state", "time": 76.4, "state": "PLANNING"}
+{"event": "plan", "time": 76.4, "plan_id": 5, "found": true, "reason": "ok", "points": [[5.880824640731167, 0.014079672187794571], [4.001735827091754, 0.8020497465054082]], "planning_ms": 25.87804605718702, "expanded": 54, "length": 2.0376141949753106, "raw_length": 2.650000039488077, "straight_moves": 53, "diagonal_moves": 0, "turns": 0, "smoothing_passes": 1}
+{"event": "state", "time": 76.5, "state": "FOLLOWING"}
+{"event": "state", "time": 80.7, "state": "SETTLING"}
+{"event": "target_reached", "time": 81.7, "index": 5, "target": [4.001735827091754, 0.8020497465054082], "error": 0.08244560490539213}
+{"event": "state", "time": 81.7, "state": "LANDING"}
+{"event": "state", "time": 87.4, "state": "FINISHED"}
+{"event": "landed", "time": 87.4, "success": true}
