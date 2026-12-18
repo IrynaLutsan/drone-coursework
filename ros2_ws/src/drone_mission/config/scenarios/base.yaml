@@ -1,0 +1,4 @@
+# route without extra obstacles
+/**:
+  ros__parameters:
+    dynamic_enabled: false

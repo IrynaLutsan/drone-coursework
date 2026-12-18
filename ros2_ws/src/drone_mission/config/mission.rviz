@@ -1,0 +1,81 @@
+Panels: []
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Planning map
+      Enabled: true
+      Value: true
+      Alpha: 0.5
+      Color Scheme: costmap
+      Draw Behind: true
+      Topic: {Value: /mission/planning_map, Depth: 1, Durability Policy: Transient Local, Reliability Policy: Reliable, History Policy: Keep Last}
+    - Class: rviz_default_plugins/Map
+      Name: Map
+      Enabled: true
+      Value: true
+      Alpha: 0.6
+      Color Scheme: map
+      Draw Behind: true
+      Topic: {Value: /mission/fused_map, Depth: 1, Durability Policy: Transient Local, Reliability Policy: Reliable, History Policy: Keep Last}
+    - Class: rviz_default_plugins/LaserScan
+      Name: Scan
+      Enabled: true
+      Value: true
+      Color Transformer: FlatColor
+      Color: 220; 30; 30
+      Style: Points
+      Size (Pixels): 3
+      Topic: {Value: /scan, Depth: 5, Durability Policy: Volatile, Reliability Policy: Best Effort, History Policy: Keep Last}
+    - Class: rviz_default_plugins/Path
+      Name: Path
+      Enabled: true
+      Value: true
+      Color: 20; 90; 230
+      Line Style: Billboards
+      Line Width: 0.06
+      Offset: {X: 0, Y: 0, Z: 0.2}
+      Topic: {Value: /mission/path, Depth: 1, Durability Policy: Transient Local, Reliability Policy: Reliable, History Policy: Keep Last}
+    - Class: rviz_default_plugins/Odometry
+      Name: Track
+      Enabled: true
+      Value: true
+      Keep: 2000
+      Position Tolerance: 0.1
+      Angle Tolerance: 3
+      Covariance: {Value: false}
+      Shape: {Value: Arrow, Color: 240; 120; 30, Alpha: 1, Shaft Length: 0.15, Shaft Radius: 0.04, Head Length: 0.1, Head Radius: 0.07}
+      Topic: {Value: /odometry, Depth: 5, Durability Policy: Volatile, Reliability Policy: Reliable, History Policy: Keep Last}
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Targets
+      Enabled: true
+      Value: true
+      Topic: {Value: /mission/markers, Depth: 1, Durability Policy: Transient Local, Reliability Policy: Reliable, History Policy: Keep Last}
+  Enabled: true
+  Global Options:
+    Background Color: 120; 120; 120
+    Fixed Frame: map
+    Frame Rate: 10
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Current View
+      Angle: 0
+      Scale: 78
+      X: 4.5
+      Y: 2.6
+      Near Clip Distance: 0.01
+      Target Frame: map
+Window Geometry:
+  Displays: {collapsed: true}
+  Views: {collapsed: true}
+  Hide Left Dock: true
+  Hide Right Dock: true
+  X: 960
+  Y: 20
+  Width: 960
+  Height: 640

@@ -1,0 +1,7 @@
+# static obstacle before takeoff, then a dynamic one in flight
+/**:
+  ros__parameters:
+    static_obstacles: [2.6, 0.55]
+    dynamic_enabled: true
+    dynamic_from_target: 2
+    dynamic_seed: -1

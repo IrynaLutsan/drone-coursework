@@ -1,0 +1,5 @@
+# obstacle on the way to p1, created before takeoff
+/**:
+  ros__parameters:
+    static_obstacles: [2.6, 0.55]
+    dynamic_enabled: false

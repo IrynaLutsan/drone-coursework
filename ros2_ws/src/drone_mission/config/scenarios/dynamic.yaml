@@ -1,0 +1,6 @@
+# obstacle at a random point of the path during the flight
+/**:
+  ros__parameters:
+    dynamic_enabled: true
+    dynamic_from_target: 1
+    dynamic_seed: -1
