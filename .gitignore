@@ -1,0 +1,11 @@
+context/
+.DS_Store
+__pycache__/
+*.pyc
+build/
+install/
+log/
+logs/
+.sitl/
+video/
+zapyska/

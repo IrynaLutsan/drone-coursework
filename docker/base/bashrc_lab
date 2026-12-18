@@ -1,0 +1,9 @@
+source /opt/ros/humble/setup.bash
+source /opt/ardu_ws/install/setup.bash
+if [ -f /workspace/fpv_labs/install/setup.bash ]; then
+    source /workspace/fpv_labs/install/setup.bash
+fi
+export GZ_VERSION=harmonic
+# package:// model uris are resolved through these paths
+export SDF_PATH="${SDF_PATH:+$SDF_PATH:}/opt/ardu_ws/install/ardupilot_gazebo/share:/opt/ardu_ws/install/ardupilot_gz_description/share"
+export GZ_SIM_RESOURCE_PATH="${GZ_SIM_RESOURCE_PATH:+$GZ_SIM_RESOURCE_PATH:}/opt/ardu_ws/install/ardupilot_gazebo/share"
